@@ -1,0 +1,75 @@
+body {
+  background: #020617;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+
+#wheel-box {
+  position: relative;
+  width: 320px;
+  height: 320px;
+  margin: 20px auto;
+}
+
+#wheel {
+  padding-top: -50px;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  border: 12px solid #fde047;
+  position: relative;
+  overflow: hidden;
+  transition: transform 4s cubic-bezier(0.17, 0.67, 0.2, 1);
+  background: conic-gradient(
+    #16a34a 0deg 30deg,
+    #22c55e 30deg 60deg,
+    #16a34a 60deg 90deg,
+    #22c55e 90deg 120deg,
+    #16a34a 120deg 150deg,
+    #22c55e 150deg 180deg,
+    #16a34a 180deg 210deg,
+    #22c55e 210deg 240deg,
+    #16a34a 240deg 270deg,
+    #22c55e 270deg 300deg,
+    #16a34a 300deg 330deg,
+    #22c55e 330deg 360deg
+  );
+}
+
+.label {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform-origin: 0% 50%;
+  font-size: 13px;
+  font-weight: bold;
+  color: #fff;
+  white-space: nowrap;
+  text-shadow: 0 0 3px #000;
+}
+
+.arrow {
+  padding-bottom: 20px;
+  width: 0;
+  height: 0;
+  border-left: 20px solid transparent;
+  border-right: 20px solid transparent;
+  border-top: 36px solid red;
+  margin: auto;
+}
+
+button {
+  padding: 14px 30px;
+  font-size: 20px;
+  border-radius: 12px;
+  border: none;
+  background: #f97316;
+  color: white;
+}
+
+#result {
+  font-size: 26px;
+  margin-top: 18px;
+  color: #22c55e;
+}
